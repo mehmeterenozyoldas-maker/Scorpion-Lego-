@@ -1,0 +1,5 @@
+{
+  "name": "Lego Scorpion IK",
+  "description": "An interactive 3D creative coding project featuring a mechanical Lego-style scorpion with inverse kinematics (IK) movement.",
+  "requestFramePermissions": []
+}
